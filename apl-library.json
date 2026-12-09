@@ -1,20 +1,20 @@
 {
-  "name": "clickhouse_migrations",
-  "package": "clickhouse-migrations",
-  "version": "1.0.0",
-  "title": "مكتبة clickhouse_migrations — مكتبة clickhouse_migrations للغة APL للغة APL",
-  "description": "مكتبة clickhouse_migrations للغة APL. كلمات عربية للغة APL تلف حزمة clickhouse_migrations.",
-  "entry": "clickhouse_migrations_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "clickhouse-migrations"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "clickhouse_migrations"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-clickhouse_migrations"
+ "name": "clickhouse_migrations",
+ "package": "clickhouse-migrations",
+ "version": "1.0.0",
+ "title": "مكتبة clickhouse_migrations للغة APL",
+ "description": "مكتبة clickhouse_migrations للغة APL. كلمات عربية للغة APL تلف حزمة clickhouse_migrations.",
+ "entry": "clickhouse_migrations_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "clickhouse-migrations"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "clickhouse_migrations"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-clickhouse_migrations"
 }
